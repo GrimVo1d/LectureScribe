@@ -1,0 +1,38 @@
+x-isolated: &isolated
+  network_mode: none
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  logging:
+    driver: none
+  tmpfs:
+    - /tmp:rw,noexec,nosuid,nodev,size=128m,mode=1777
+  user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+  init: true
+
+services:
+  transcribe:
+    <<: *isolated
+    build:
+      context: ./docker
+      target: runtime
+    volumes:
+      - ./transcribe.py:/app/transcribe.py:ro
+      - ./lecture:/app/lecture:ro
+      - ./config:/app/config:ro
+      - ./models:/app/models:ro
+      - ./input:/app/input:ro
+      - ./output:/app/output
+    command: ["input"]
+  dev:
+    <<: *isolated
+    profiles: [dev]
+    build:
+      context: ./docker
+      target: dev
+    volumes:
+      - ./transcribe.py:/app/transcribe.py:ro
+      - ./lecture:/app/lecture:ro
+      - ./config:/app/config:ro
+      - ./tests:/app/tests:ro
+      - ./pyproject.toml:/app/pyproject.toml:ro

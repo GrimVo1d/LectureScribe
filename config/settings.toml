@@ -1,0 +1,10 @@
+[speech]
+language = "ru"
+vad = true
+threshold = 0.4
+silence_ms = 650
+padding_ms = 200
+
+[notes]
+chunk_bytes = 12000
+chapter_minutes = 8

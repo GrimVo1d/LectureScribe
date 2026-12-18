@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="210" viewBox="0 0 1040 210" role="img" aria-labelledby="title">
+  <title id="title">LectureScribe · Python 3.11+ · macOS Metal · Docker CPU · MIT</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#0d182a"/><stop offset="1" stop-color="#142d43"/>
+    </linearGradient>
+    <linearGradient id="audio">
+      <stop stop-color="#5ce8bd"/><stop offset="1" stop-color="#8fb4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1040" height="210" rx="22" fill="url(#bg)"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <text x="45" y="100" font-size="70" letter-spacing="-3" font-weight="700" fill="#f5faff">Lecture<tspan fill="#64e5bf">Scribe</tspan></text>
+    <g font-size="18" font-weight="600" fill="#d6ebff" text-anchor="middle">
+      <rect x="48" y="131" width="145" height="38" rx="9" fill="#223951"/><text x="120.5" y="156">Python 3.11+</text>
+      <rect x="203" y="131" width="156" height="38" rx="9" fill="#223951"/><text x="281" y="156">macOS Metal</text>
+      <rect x="369" y="131" width="143" height="38" rx="9" fill="#223951"/><text x="440.5" y="156">Docker CPU</text>
+      <rect x="522" y="131" width="69" height="38" rx="9" fill="#223951"/><text x="556.5" y="156">MIT</text>
+    </g>
+  </g>
+  <g stroke="#91b6dc" stroke-opacity=".25" stroke-dasharray="2 7">
+    <path d="M638 45H997M638 105H997M638 165H997"/>
+  </g>
+  <path fill="none" stroke="url(#audio)" stroke-width="6" stroke-linecap="round"
+    d="M638 103v4 M648 99v12 M658 91v28 M668 96v18 M678 86v38 M688 73v64 M698 85v40 M708 96v18 M718 100v10 M728 91v28 M738 75v60 M748 55v100 M758 68v74 M768 41v128 M778 57v96 M788 80v50 M798 95v20 M808 100v10 M818 91v28 M828 82v46 M838 90v30 M848 99v12 M858 101v8 M868 95v20 M878 78v54 M888 58v94 M898 72v66 M908 49v112 M918 73v64 M928 83v44 M938 96v18 M948 101v8 M958 93v24 M968 85v40 M978 96v18 M988 99v12 M998 103v4"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "transcription": [
+    {"offsets": {"from": 0, "to": 2500}, "text": "Запустим докер и подключим постгрес."},
+    {"offsets": {"from": 2500, "to": 5500}, "text": "Для связи используйте demo@example.org."}
+  ]
+}
